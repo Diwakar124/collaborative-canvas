@@ -1,0 +1,46 @@
+body {
+  margin: 0;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+#toolbar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px;
+  background: #f4f4f4;
+  border-bottom: 1px solid #ddd;
+}
+
+#drawingCanvas {
+  flex: 1;
+  border: 1px solid #ccc;
+  cursor: crosshair;
+}
+
+button {
+  padding: 6px 10px;
+  cursor: pointer;
+  border-radius: 6px;
+  border: 1px solid #aaa;
+  background: white;
+}
+
+button:hover {
+  background: #eee;
+}
+#drawingCanvas {
+  flex: 1;
+  border: 1px solid #ccc;
+  cursor: crosshair;
+}
+
+#drawingCanvas.drawing {
+  cursor: none; /* hides cursor while drawing */
+}
+canvas {
+  touch-action: none; /* Prevent scroll/pan interference */
+}
